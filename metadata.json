@@ -1,0 +1,6 @@
+{
+  "name": "منصة تقييم الأداء الوظيفي ورفع الشواهد | ثانوية الإمام السمهودي",
+  "description": "منصة تقييم الأداء الوظيفي ورفع الشواهد لثانوية الإمام السمهودي مع الربط السحابي بقاعدة بيانات Firebase Firestore وتسجيل الدخول المجهول.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
